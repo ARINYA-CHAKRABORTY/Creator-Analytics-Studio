@@ -1,0 +1,1 @@
+The full Project 1 draft in reference.docx is the layout source. Preserve its cover, author, section order, numbered requirements, bullet hierarchy and page breaks. Version 1.1 describes the single-creator implementation and separates live provider verification from automated checks.
